@@ -1,0 +1,17 @@
+{
+  "name": "hardcover-add-books",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Add a list of books to a Hardcover library from one command, paced by the official SDK.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "@hardcover/sdk": "0.1.3"
+  }
+}
